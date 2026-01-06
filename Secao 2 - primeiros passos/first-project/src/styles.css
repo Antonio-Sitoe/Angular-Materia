@@ -1,3 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import "tailwindcss";
+
+input {
+    padding: 4px;
+}
+
+.button {
+    background: black;
+    border-radius: 4px;
+    color: white;
+    padding: 6px;
+    width: 100%;
+}

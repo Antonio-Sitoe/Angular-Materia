@@ -1,4 +1,4 @@
-<p>Meu nome e {{name}}</p>
-<p>Expressap e {{num1+5}}</p>
-<p>Binding da prop {{num1}}</p>
-<button (click)="getFullPrice()">Clique {{undefined}}.</button>
+<p>{{name}}</p>
+<input type="text" (keyup)="onKeyUp($event)" [disabled]="isdisabled" id="input" value="name">
+<div style="margin-top: 10px;">{{name}}</div>
+<button class="button" (click)="enableInput">Disabled</button>

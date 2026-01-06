@@ -3,16 +3,20 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-cards',
   imports: [],
+  styleUrl: "./cards.css",
   templateUrl: './cards.html',
-  styleUrl: './cards.css',
 })
 export class Cards {
-  private name: string = "Antonio Sitoe";
-  private num1 = 5;
- 
-  private  getFullPrice(): string{
-    this.num1=5455454;
-    return this.name + ' MT'
-  }
+  name: string = "Antonio Sitoe";
+  isdisabled: boolean = false;
 
+  enableInput() {
+    if (this.isdisabled) this.isdisabled = false;
+    else this.isdisabled = true
+  }
+  onKeyUp(event: KeyboardEvent) {
+    const input = event.target as HTMLInputElement;
+    console.log(input.value)
+    this.name = input.value;
+  }
 }
