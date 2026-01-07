@@ -1,0 +1,6 @@
+<main class="main">
+  <button (click)="onClick()" [attr.title]="text" class="bg-red-500 p-4 rounded">Testaar</button> <router-outlet />
+  <button [attr.disabled]="isdisabled ? true : null" [attr.title]="text"
+    class="bg-red-500 p-4 rounded disabled:bg-gray-100">Testaar</button>
+  <router-outlet />
+</main>

@@ -1,6 +1,13 @@
-<main class="main">
+<main class="main flex flex-col gap-4">
   <button (click)="onClick()" [attr.title]="text" class="bg-red-500 p-4 rounded">Testaar</button> <router-outlet />
   <button [attr.disabled]="isdisabled ? true : null" [attr.title]="text"
     class="bg-red-500 p-4 rounded disabled:bg-gray-100">Testaar</button>
+
+  <button [style.width]="'200px'" class="bg-red-500">Botao 1</button>
+
+  <div class="w-20 h-20 bg-gray-100">
+
+  </div>
+
   <router-outlet />
 </main>
