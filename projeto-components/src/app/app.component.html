@@ -1,5 +1,4 @@
 <div class="cards-container">
-  <app-card planType="cardPlanType" [planPrice]="cardPlanValue"></app-card>
-
-  <app-card-roxo></app-card-roxo>
+  <app-card [planType]="cardPlanType" [planPrice]="cardPlanValue"></app-card>
+  <input type="text" #myInput (keyup)="handlePlanType(myInput.value)" />
 </div>

@@ -7,6 +7,16 @@ import { Component, Input } from '@angular/core';
 })
 
 export class CardComponent {
-  @Input({ required: true }) planType: string = ''
   @Input() planPrice: number = 0
+
+  private _planType: string = ''
+
+  @Input("planType") set planType(value: string){
+    this._planType = value.toUpperCase()
+  }
+  
+  get planType(): string {
+    return this._planType
+  }
+
 }
